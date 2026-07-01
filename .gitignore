@@ -1,0 +1,25 @@
+# Dados
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# Modelos treinados
+models/*.pkl
+models/*.joblib
+
+# Arquivos pessoais
+COMANDOS_GITHUB.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ambiente virtual
+venv/
+.env/
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
